@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Home",
+    "path": "/"
+  },
+  {
+    "id": 2,
+    "name": "Fixture",
+    "path": "/about"
+  },
+  {
+    "id": 3,
+    "name": "Teams",
+    "path": "/services"
+  },
+  {
+    "id": 4,
+    "name": "Schedules",
+    "path": "/blog"
+  }
+  
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playerType": "Bowler",
+    "rating": 9.8,
+    "price": 90909,
+    "batting": "Right-hand bat",
+    "bowllingStyle": "Right-arm medium",
+    "playersImg": "https://i.ibb.co.com/fVGjkhLw/fiz.jpg"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 9.5,
+    "price": 11016,
+    "batting": "Right-hand bat",
+    "bowllingStyle": "Right-arm offbreak",
+    "playersImg": "https://i.ibb.co.com/d06M9Xz9/ba.gif"
+  },
+  {
+    "playerName": "Rohit Sharma",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 9.6,
+    "price": 10316,
+    "batting": "Right-hand bat",
+    "bowllingStyle": "Right-arm offbreak",
+    "playersImg": "https://i.ibb.co.com/pjYvDK5x/rohit-sharma.webp"
+  },
+  {
+    "playerName": "kane williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 9.3,
+    "price": 11061,
+    "batting": "Left-hand bat",
+    "bowllingStyle": "Right-arm legbreak",
+    "playersImg": "https://i.ibb.co.com/ZRbC8KYk/Kane-Williamson.webp"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 9.7,
+    "price": 12016,
+    "batting": "Left-hand bat",
+    "bowllingStyle": "Left-arm orthodox",
+    "playersImg": "https://i.ibb.co.com/tp957Hyt/shakib-3160647.jpg"
+  },
+  {
+    "playerName": "joe root",
+    "playerCountry": "England",
+    "playerType": "All-Rounder",
+    "rating": 9.2,
+    "price": 100016,
+    "batting": "Left-hand bat",
+    "bowllingStyle": "Right-arm fast-medium",
+    "playersImg": "https://i.ibb.co.com/rGyq2YJN/Joe-Root.jpg"
+  },
+  {
+    "playerName": "Steve Smith",
+    "playerCountry": "Australia",
+    "playerType": "All-Rounder",
+    "rating": 9.0,
+    "price": 11006,
+    "batting": "Right-hand bat",
+    "bowllingStyle": "Right-arm fast-medium",
+    "playersImg": "https://i.ibb.co.com/TMcnggMS/9.avif"
+  },
+  {
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playerType": "Bowler",
+    "rating": 9.6,
+    "price": 11106,
+    "batting": "Right-hand bat",
+    "bowllingStyle": "Right-arm fast",
+    "playersImg": "https://i.ibb.co.com/cKHPg1Gg/Rashid-Khan.avif"
+  },
+  {
+    "playerName": "Mitchell Starc",
+    "playerCountry": "Australia",
+    "playerType": "Bowler",
+    "rating": 9.4,
+    "price": 11061,
+    "batting": "Left-hand bat",
+    "bowllingStyle": "Left-arm fast",
+    "playersImg": "https://i.ibb.co.com/wFYRGJDP/Mitchell-Starc.webp"
+  },
+  {
+    "playerName": "Kagiso Rabada",
+    "playerCountry": "South Africa",
+    "playerType": "Bowler",
+    "rating": 9.3,
+    "price": 113006,
+    "batting": "Right-hand bat",
+    "bowllingStyle": "Left-arm fast-medium",
+    "playersImg": "https://i.ibb.co.com/8g5NNjpn/Kagiso-Rabada.webp"
+  },
+  {
+    "playerName": "Dasun Shanaka",
+    "playerCountry": "Sri Lanka",
+    "playerType": "Wicketkeeper",
+    "rating": 9.5,
+    "price": 101106,
+    "batting": "Right-hand bat",
+    "bowllingStyle": "None",
+    "playersImg": "https://i.ibb.co.com/TMWtd44Z/siri.webp"
+  }
+]
